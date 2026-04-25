@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 148" role="img" aria-labelledby="title">
+  <title id="title">Architekturbüro Stäbler</title>
+  <g fill="#e67825">
+    <polygon points="22,38 85,38 126,79 99,106 58,65 22,65"/>
+    <polygon points="133,38 191,38 144,86 86,86"/>
+    <polygon points="52,112 112,112 154,70 181,97 123,137 52,137"/>
+    <polygon points="177,112 226,63 267,63 218,112"/>
+  </g>
+  <g fill="#111413" font-family="Arial, Helvetica, sans-serif">
+    <text x="296" y="52" font-size="29" font-weight="800" letter-spacing=".5">ARCHITEKTURBÜRO</text>
+    <text x="296" y="118" font-size="64" font-weight="900" letter-spacing="1">STÄBLER</text>
+  </g>
+</svg>
